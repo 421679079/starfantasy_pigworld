@@ -1,0 +1,81 @@
+{
+  "game_table_click": {
+    "subtitle": "subtitles.starfantasy_pigworld.game_table_click",
+    "sounds": [
+      "starfantasy_pigworld:game_table_click"
+    ]
+  },
+  "game_table_hit": {
+    "subtitle": "subtitles.starfantasy_pigworld.game_table_hit",
+    "sounds": [
+      "starfantasy_pigworld:game_table_hit_1",
+      "starfantasy_pigworld:game_table_hit_2",
+      "starfantasy_pigworld:game_table_hit_3"
+    ]
+  },
+  "game_table_complete": {
+    "subtitle": "subtitles.starfantasy_pigworld.game_table_complete",
+    "sounds": [
+      "starfantasy_pigworld:game_table_complete"
+    ]
+  },
+  "game_table_failed": {
+    "subtitle": "subtitles.starfantasy_pigworld.game_table_failed",
+    "sounds": [
+      "starfantasy_pigworld:game_table_failed"
+    ]
+  },
+  "buy": {
+    "subtitle": "subtitles.starfantasy_pigworld.buy",
+    "sounds": [
+      {
+        "name": "starfantasy_pigworld:buy",
+        "stream": false
+      }
+    ]
+  },
+  "gacha_tier_1": {
+    "subtitle": "subtitles.starfantasy_pigworld.gacha_tier",
+    "sounds": [
+      {
+        "name": "starfantasy_pigworld:gacha_tier_1",
+        "stream": false
+      }
+    ]
+  },
+  "gacha_tier_2": {
+    "subtitle": "subtitles.starfantasy_pigworld.gacha_tier",
+    "sounds": [
+      {
+        "name": "starfantasy_pigworld:gacha_tier_2",
+        "stream": false
+      }
+    ]
+  },
+  "gacha_tier_3": {
+    "subtitle": "subtitles.starfantasy_pigworld.gacha_tier",
+    "sounds": [
+      {
+        "name": "starfantasy_pigworld:gacha_tier_3",
+        "stream": false
+      }
+    ]
+  },
+  "gacha_tier_4": {
+    "subtitle": "subtitles.starfantasy_pigworld.gacha_tier",
+    "sounds": [
+      {
+        "name": "starfantasy_pigworld:gacha_tier_4",
+        "stream": false
+      }
+    ]
+  },
+  "music.bgm01": {
+    "sounds": [
+      {
+        "name": "starfantasy_pigworld:music/bgm01",
+        "stream": true
+      }
+    ]
+  }
+}

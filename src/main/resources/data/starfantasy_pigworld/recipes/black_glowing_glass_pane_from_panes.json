@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "starfantasy_pigworld:glowing_glass_pane",
+  "pattern": [
+    "###",
+    "#D#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "starfantasy_pigworld:glowing_glass_pane"
+    },
+    "D": {
+      "item": "minecraft:black_dye"
+    }
+  },
+  "result": {
+    "item": "starfantasy_pigworld:black_glowing_glass_pane",
+    "count": 8
+  }
+}

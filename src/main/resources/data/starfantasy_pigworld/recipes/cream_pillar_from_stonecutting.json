@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "starfantasy_pigworld:cream_bricks"
+  },
+  "result": "starfantasy_pigworld:cream_pillar",
+  "count": 1
+}

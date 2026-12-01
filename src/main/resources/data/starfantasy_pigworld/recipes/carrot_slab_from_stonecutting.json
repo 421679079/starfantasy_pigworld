@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "starfantasy_pigworld:carrot_bricks"
+  },
+  "result": "starfantasy_pigworld:carrot_slab",
+  "count": 2
+}

@@ -1,0 +1,8 @@
+{
+  "type": "starfantasy_pigworld:landscape",
+  "biomes": "starfantasy_pigworld:berry_garden",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "grove": true
+}

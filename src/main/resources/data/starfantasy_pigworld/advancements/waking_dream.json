@@ -1,0 +1,69 @@
+{
+  "parent": "starfantasy_pigworld:enter_pigworld",
+  "display": {
+    "icon": {
+      "item": "starfantasy_pigworld:star_spring_portal"
+    },
+    "title": {
+      "text": "",
+      "extra": [
+        {
+          "translate": "advancement.starfantasy_pigworld.waking_dream.title.1",
+          "color": "#ffb9d7"
+        },
+        {
+          "translate": "advancement.starfantasy_pigworld.waking_dream.title.2",
+          "color": "#ffc0db"
+        },
+        {
+          "translate": "advancement.starfantasy_pigworld.waking_dream.title.3",
+          "color": "#ffc7df"
+        },
+        {
+          "translate": "advancement.starfantasy_pigworld.waking_dream.title.4",
+          "color": "#ffcee3"
+        },
+        {
+          "translate": "advancement.starfantasy_pigworld.waking_dream.title.5",
+          "color": "#ffd5e7"
+        },
+        {
+          "translate": "advancement.starfantasy_pigworld.waking_dream.title.6",
+          "color": "#ffdceb"
+        },
+        {
+          "translate": "advancement.starfantasy_pigworld.waking_dream.title.7",
+          "color": "#ffe3ef"
+        },
+        {
+          "translate": "advancement.starfantasy_pigworld.waking_dream.title.8",
+          "color": "#ffeaf3"
+        },
+        {
+          "translate": "advancement.starfantasy_pigworld.waking_dream.title.9",
+          "color": "#fff1f7"
+        },
+        {
+          "translate": "advancement.starfantasy_pigworld.waking_dream.title.10",
+          "color": "#fff8fb"
+        },
+        {
+          "translate": "advancement.starfantasy_pigworld.waking_dream.title.11",
+          "color": "#ffffff"
+        }
+      ]
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.waking_dream.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

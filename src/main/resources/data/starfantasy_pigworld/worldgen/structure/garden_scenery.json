@@ -1,0 +1,58 @@
+{
+  "type": "starfantasy_pigworld:landscape",
+  "biomes": "starfantasy_pigworld:berry_garden",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "grove": false,
+  "variants": [
+    {
+      "template": "starfantasy_pigworld:landscapes/garden_scenery/swing",
+      "ground_anchor": [
+        8,
+        0,
+        6
+      ]
+    },
+    {
+      "template": "starfantasy_pigworld:landscapes/garden_scenery/flower_stand",
+      "ground_anchor": [
+        4,
+        -1,
+        2
+      ]
+    },
+    {
+      "template": "starfantasy_pigworld:landscapes/garden_scenery/blossom_bench",
+      "ground_anchor": [
+        4,
+        -1,
+        3
+      ]
+    },
+    {
+      "template": "starfantasy_pigworld:landscapes/garden_scenery/lattice_bench",
+      "ground_anchor": [
+        4,
+        -1,
+        3
+      ]
+    },
+    {
+      "template": "starfantasy_pigworld:landscapes/garden_scenery/parasol",
+      "ground_anchor": [
+        4,
+        -1,
+        4
+      ]
+    },
+    {
+      "template": "starfantasy_pigworld:landscapes/garden_scenery/heart",
+      "ground_anchor": [
+        6,
+        -1,
+        2
+      ]
+    }
+  ]
+}

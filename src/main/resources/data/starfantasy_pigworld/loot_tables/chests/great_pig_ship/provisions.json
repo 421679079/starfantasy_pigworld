@@ -1,0 +1,64 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "starfantasy_pigworld:money"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.5
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "starfantasy_pigworld:chests/great_pig_ship/supplies/provisions_carrot"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "starfantasy_pigworld:chests/great_pig_ship/supplies/provisions_potato"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "starfantasy_pigworld:chests/great_pig_ship/supplies/provisions_wheat"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "starfantasy_pigworld:chests/great_pig_ship/supplies/provisions_dried_kelp"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "starfantasy_pigworld:chests/great_pig_ship/supplies/provisions_cooked_cod"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "starfantasy_pigworld:chests/great_pig_ship/supplies/provisions_apple"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:honey_bottle"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.15
+        }
+      ]
+    }
+  ]
+}

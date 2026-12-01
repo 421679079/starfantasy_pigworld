@@ -1,0 +1,46 @@
+{
+  "parent": "starfantasy_pigworld:enter_pigworld",
+  "display": {
+    "icon": {
+      "item": "minecraft:map"
+    },
+    "title": {
+      "translate": "structure.starfantasy_pigworld.heart_pond"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.discover_structure",
+      "with": [
+        {
+          "translate": "structure.starfantasy_pigworld.heart_pond"
+        }
+      ]
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "found": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "starfantasy_pigworld:heart_pond"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "found"
+    ]
+  ]
+}

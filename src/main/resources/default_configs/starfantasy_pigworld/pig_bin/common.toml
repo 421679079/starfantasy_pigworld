@@ -1,0 +1,51 @@
+[settlement]
+# 结算开始时间，0～23999 tick
+start_time = 0
+# 结算结束时间，0～23999 tick
+end_time = 1200
+
+[money]
+# 每枚猪币对应的财产数，1～999999999
+units_per_coin = 1000
+
+[inflation]
+# 同种物品连续结算时，每次扣减的原价百分比，0～100
+decrease_percent_per_repeat = 20
+# 售价最低保留原价的百分比，0～100。
+minimum_price_percent = 20
+
+[big_pig_bin]
+# 每位玩家最多放置的猪币箱数量，1～5
+max_bins_per_player = 1
+# 基础出售格数，1～27
+initial_sell_slots = 5
+
+[gacha]
+# 单次抽奖消耗的财产
+single_cost = 160
+# 定轨必中所需的最高稀有度出货次数，1～999
+target_required_hits = 2
+
+[gacha.rarities.1]
+# 基础抽取权重
+weight = 700
+# 保底所需次数
+pity = 0
+
+[gacha.rarities.2]
+# 基础抽取权重
+weight = 285
+# 保底所需次数
+pity = 10
+
+[gacha.rarities.3]
+# 基础抽取权重
+weight = 10
+# 保底所需次数
+pity = 70
+
+[gacha.rarities.4]
+# 基础抽取权重
+weight = 5
+# 保底所需次数
+pity = 200

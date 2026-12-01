@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "starfantasy_pigworld:tideworker_gloves"
+    },
+    {
+      "item": "starfantasy_pigworld:skyworker_gloves"
+    }
+  ],
+  "result": {
+    "item": "starfantasy_pigworld:boundless_gloves",
+    "count": 1
+  }
+}

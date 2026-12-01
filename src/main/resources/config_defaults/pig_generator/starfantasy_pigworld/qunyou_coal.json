@@ -1,0 +1,8 @@
+{
+  "production_ticks": 600,
+  "loot": [
+    { "item": "minecraft:coal_block", "min": 0, "max": 1, "weight": 1 },
+    { "item": "minecraft:coal", "min": 1, "max": 3, "weight": 10 },
+    { "item": "minecraft:air", "weight": 20 }
+  ]
+}

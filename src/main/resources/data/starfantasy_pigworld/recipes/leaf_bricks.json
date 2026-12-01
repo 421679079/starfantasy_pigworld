@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    "BLB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "tag": "minecraft:leaves"
+    },
+    "L": {
+      "item": "minecraft:bricks"
+    }
+  },
+  "result": {
+    "item": "starfantasy_pigworld:leaf_bricks",
+    "count": 1
+  }
+}

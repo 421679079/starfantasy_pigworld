@@ -1,0 +1,50 @@
+{
+  "parent": "starfantasy_pigworld:enter_pigworld",
+  "display": {
+    "icon": {
+      "item": "starfantasy_pigworld:entity_icon",
+      "nbt": "{EntityType:\"starfantasy_pigworld:qunyou_netherite\"}"
+    },
+    "title": {
+      "translate": "entity.starfantasy_pigworld.qunyou_netherite"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.observe_netherite_pig.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "observed": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "player",
+                "looking_at": {
+                  "type": "starfantasy_pigworld:qunyou_netherite",
+                  "distance": {
+                    "absolute": {
+                      "max": 30
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "observed"
+    ]
+  ]
+}

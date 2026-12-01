@@ -1,0 +1,15 @@
+{
+  "type": "starfantasy_pigworld:landscape",
+  "biomes": "starfantasy_pigworld:berry_garden",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "grove": false,
+  "template": "starfantasy_pigworld:landscapes/giant_pig_statue",
+  "ground_anchor": [
+    19,
+    2,
+    23
+  ],
+  "allow_wet_edges": true
+}

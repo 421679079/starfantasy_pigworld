@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "starfantasy_pigworld:block/game_table" },
+    "facing=east": { "model": "starfantasy_pigworld:block/game_table", "y": 90 },
+    "facing=south": { "model": "starfantasy_pigworld:block/game_table", "y": 180 },
+    "facing=west": { "model": "starfantasy_pigworld:block/game_table", "y": 270 }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "starfantasy_pigworld:use_alchemy_pig",
+  "display": {
+    "icon": {
+      "item": "minecraft:blaze_powder"
+    },
+    "title": {
+      "translate": "advancement.starfantasy_pigworld.alchemy_order.title"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.alchemy_order.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "completed"
+    ]
+  ]
+}

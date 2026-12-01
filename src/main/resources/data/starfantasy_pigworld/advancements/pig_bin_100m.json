@@ -1,0 +1,29 @@
+{
+  "parent": "starfantasy_pigworld:pig_bin_10m",
+  "display": {
+    "icon": {
+      "item": "starfantasy_pigworld:money"
+    },
+    "title": {
+      "translate": "advancement.starfantasy_pigworld.pig_bin_100m.title",
+      "color": "red"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.pig_bin_100m.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "completed"
+    ]
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "parent": "starfantasy_pigworld:pig_bin_gacha",
+  "display": {
+    "icon": {
+      "item": "minecraft:campfire"
+    },
+    "title": {
+      "translate": "advancement.starfantasy_pigworld.pig_bin_gacha_hard_pity.title",
+      "color": "red"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.pig_bin_gacha_hard_pity.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "completed"
+    ]
+  ]
+}

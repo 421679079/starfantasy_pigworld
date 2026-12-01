@@ -1,0 +1,29 @@
+{
+  "parent": "starfantasy_pigworld:pig_bin_start",
+  "display": {
+    "icon": {
+      "item": "minecraft:oak_hanging_sign"
+    },
+    "title": {
+      "translate": "advancement.starfantasy_pigworld.pig_bin_shop_purchase.title",
+      "color": "green"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.pig_bin_shop_purchase.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "completed"
+    ]
+  ]
+}

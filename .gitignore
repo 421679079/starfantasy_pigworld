@@ -1,0 +1,13 @@
+.gradle/
+build/
+run/
+.idea/
+.vscode/
+*.iml
+*.log
+*.jar
+*.png
+*.ogg
+*.ttf
+*.nbt
+*.bbmodel

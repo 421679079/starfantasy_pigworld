@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "starfantasy_pigworld:gilded_cream_bricks"
+    }
+  },
+  "result": {
+    "item": "starfantasy_pigworld:gilded_cream_slab",
+    "count": 6
+  }
+}

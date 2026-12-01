@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "starfantasy_pigworld:block/pig_generator" },
+    "facing=east": { "model": "starfantasy_pigworld:block/pig_generator", "y": 90 },
+    "facing=south": { "model": "starfantasy_pigworld:block/pig_generator", "y": 180 },
+    "facing=west": { "model": "starfantasy_pigworld:block/pig_generator", "y": 270 }
+  }
+}

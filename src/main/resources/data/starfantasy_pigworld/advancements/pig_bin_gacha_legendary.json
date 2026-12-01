@@ -1,0 +1,29 @@
+{
+  "parent": "starfantasy_pigworld:pig_bin_gacha",
+  "display": {
+    "icon": {
+      "item": "minecraft:bamboo_sign"
+    },
+    "title": {
+      "translate": "advancement.starfantasy_pigworld.pig_bin_gacha_legendary.title",
+      "color": "#FF8800"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.pig_bin_gacha_legendary.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "completed"
+    ]
+  ]
+}

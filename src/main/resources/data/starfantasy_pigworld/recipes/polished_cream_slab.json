@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "starfantasy_pigworld:cream_tiles"
+    }
+  },
+  "result": {
+    "item": "starfantasy_pigworld:polished_cream_slab",
+    "count": 6
+  }
+}

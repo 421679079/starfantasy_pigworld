@@ -1,0 +1,38 @@
+{
+  "parent": "starfantasy_pigworld:root",
+  "display": {
+    "icon": {
+      "item": "starfantasy_pigworld:big_pig_bin"
+    },
+    "title": {
+      "translate": "advancement.starfantasy_pigworld.pig_bin_start.title",
+      "color": "yellow"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.pig_bin_start.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_big_pig_bin": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "starfantasy_pigworld:big_pig_bin"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_big_pig_bin"
+    ]
+  ]
+}

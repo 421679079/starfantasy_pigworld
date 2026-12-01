@@ -1,0 +1,33 @@
+{
+  "parent": "starfantasy_pigworld:enter_pigworld",
+  "display": {
+    "icon": {
+      "item": "starfantasy_pigworld:pig_generator"
+    },
+    "title": {
+      "translate": "advancement.starfantasy_pigworld.obtain_pig_generator.title",
+      "color": "#87CEFA"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.obtain_pig_generator.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_generator": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "starfantasy_pigworld:pig_generator"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

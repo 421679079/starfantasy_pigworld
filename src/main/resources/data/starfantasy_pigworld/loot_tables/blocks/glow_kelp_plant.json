@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "starfantasy_pigworld:glow_kelp"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "starfantasy_pigworld:blocks/glow_kelp_plant"
+}

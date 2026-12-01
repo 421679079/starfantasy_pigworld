@@ -1,0 +1,33 @@
+{
+  "parent": "starfantasy_pigworld:enter_pigworld",
+  "display": {
+    "icon": {
+      "item": "starfantasy_pigworld:seawater_filter"
+    },
+    "title": {
+      "translate": "advancement.starfantasy_pigworld.obtain_seawater_filter.title",
+      "color": "green"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.obtain_seawater_filter.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_filter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "starfantasy_pigworld:seawater_filter"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

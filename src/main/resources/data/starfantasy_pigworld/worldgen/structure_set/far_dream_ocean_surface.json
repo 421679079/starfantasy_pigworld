@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "starfantasy_pigworld:great_pig_ship",
+      "weight": 1
+    },
+    {
+      "structure": "starfantasy_pigworld:pig_ship",
+      "weight": 2
+    },
+    {
+      "structure": "starfantasy_pigworld:pig_skiff",
+      "weight": 3
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 36,
+    "separation": 24,
+    "salt": 91463573
+  }
+}

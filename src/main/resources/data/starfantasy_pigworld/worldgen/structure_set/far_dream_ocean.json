@@ -1,0 +1,30 @@
+{
+  "structures": [
+    {
+      "structure": "starfantasy_pigworld:drift_bottle",
+      "weight": 3
+    },
+    {
+      "structure": "starfantasy_pigworld:diving_bell_ruins",
+      "weight": 2
+    },
+    {
+      "structure": "starfantasy_pigworld:moon_jelly_garden",
+      "weight": 2
+    },
+    {
+      "structure": "starfantasy_pigworld:sleeping_giant_clam",
+      "weight": 2
+    },
+    {
+      "structure": "starfantasy_pigworld:ocean_shelter",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 12,
+    "separation": 8,
+    "salt": 29482157
+  }
+}

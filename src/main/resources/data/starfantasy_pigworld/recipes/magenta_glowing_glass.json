@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "starfantasy_pigworld:glowing_glass",
+  "pattern": [
+    "###",
+    "#D#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "starfantasy_pigworld:glowing_glass"
+    },
+    "D": {
+      "item": "minecraft:magenta_dye"
+    }
+  },
+  "result": {
+    "item": "starfantasy_pigworld:magenta_glowing_glass",
+    "count": 8
+  }
+}

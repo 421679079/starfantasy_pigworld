@@ -1,0 +1,39 @@
+{
+  "parent": "starfantasy_pigworld:find_pig_village",
+  "display": {
+    "icon": {
+      "item": "minecraft:golden_carrot"
+    },
+    "title": {
+      "translate": "advancement.starfantasy_pigworld.breed_pig_villager.title"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.breed_pig_villager.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "bred": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "parent": {
+          "type": "starfantasy_pigworld:pig_villager"
+        },
+        "partner": {
+          "type": "starfantasy_pigworld:pig_villager"
+        },
+        "child": {
+          "type": "starfantasy_pigworld:pig_villager"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "bred"
+    ]
+  ]
+}

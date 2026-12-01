@@ -1,0 +1,28 @@
+{
+  "parent": "starfantasy_pigworld:feed_flying_pig",
+  "display": {
+    "icon": {
+      "item": "minecraft:elytra"
+    },
+    "title": {
+      "translate": "advancement.starfantasy_pigworld.ride_flying_pig.title"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.ride_flying_pig.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "completed"
+    ]
+  ]
+}

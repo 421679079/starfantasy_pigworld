@@ -1,0 +1,41 @@
+{
+  "fallback": "starfantasy_pigworld:pig_village/terminators",
+  "elements": [
+    {
+      "weight": 6,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "starfantasy_pigworld:pig_village/streets/straight",
+        "processors": "starfantasy_pigworld:pig_village/foundation",
+        "projection": "terrain_matching"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "starfantasy_pigworld:pig_village/streets/corner",
+        "processors": "starfantasy_pigworld:pig_village/foundation",
+        "projection": "terrain_matching"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "starfantasy_pigworld:pig_village/streets/junction",
+        "processors": "starfantasy_pigworld:pig_village/foundation",
+        "projection": "terrain_matching"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "starfantasy_pigworld:pig_village/streets/cross",
+        "processors": "starfantasy_pigworld:pig_village/foundation",
+        "projection": "terrain_matching"
+      }
+    }
+  ]
+}

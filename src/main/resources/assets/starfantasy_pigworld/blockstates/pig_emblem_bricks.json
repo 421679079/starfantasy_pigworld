@@ -1,0 +1,24 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "starfantasy_pigworld:block/pig_emblem_bricks",
+      "y": 0,
+      "uvlock": true
+    },
+    "facing=east": {
+      "model": "starfantasy_pigworld:block/pig_emblem_bricks",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=south": {
+      "model": "starfantasy_pigworld:block/pig_emblem_bricks",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=west": {
+      "model": "starfantasy_pigworld:block/pig_emblem_bricks",
+      "y": 270,
+      "uvlock": true
+    }
+  }
+}

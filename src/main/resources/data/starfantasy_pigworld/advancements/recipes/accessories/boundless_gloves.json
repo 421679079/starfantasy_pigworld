@@ -1,0 +1,47 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_tideworker_gloves": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "starfantasy_pigworld:tideworker_gloves"
+            ]
+          }
+        ]
+      }
+    },
+    "has_skyworker_gloves": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "starfantasy_pigworld:skyworker_gloves"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "starfantasy_pigworld:accessories/boundless_gloves"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_tideworker_gloves",
+      "has_skyworker_gloves",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "starfantasy_pigworld:accessories/boundless_gloves"
+    ]
+  }
+}

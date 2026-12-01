@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "CPC",
+    "CCC"
+  ],
+  "key": {
+    "C": {
+      "item": "starfantasy_pigworld:cream_bricks"
+    },
+    "P": {
+      "item": "starfantasy_pigworld:pig_panel"
+    }
+  },
+  "result": {
+    "item": "starfantasy_pigworld:pig_emblem_bricks",
+    "count": 1
+  }
+}

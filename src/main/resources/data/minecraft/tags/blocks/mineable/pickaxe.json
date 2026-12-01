@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "starfantasy_pigworld:cream_bricks",
+    "starfantasy_pigworld:cream_brick_slab",
+    "starfantasy_pigworld:cream_brick_stairs",
+    "starfantasy_pigworld:cream_tiles",
+    "starfantasy_pigworld:pig_emblem_bricks",
+    "starfantasy_pigworld:carrot_bricks",
+    "starfantasy_pigworld:carrot_slab",
+    "starfantasy_pigworld:leaf_bricks",
+    "starfantasy_pigworld:leaf_slab",
+    "starfantasy_pigworld:cream_pillar",
+    "starfantasy_pigworld:cream_brick_wall",
+    "starfantasy_pigworld:gilded_cream_bricks",
+    "starfantasy_pigworld:gilded_cream_stairs",
+    "starfantasy_pigworld:gilded_cream_slab",
+    "starfantasy_pigworld:pig_panel",
+    "starfantasy_pigworld:pig_generator",
+    "starfantasy_pigworld:seawater_filter",
+    "starfantasy_pigworld:polished_cream_slab",
+    "starfantasy_pigworld:polished_cream_stairs",
+    "starfantasy_pigworld:polished_cream_wall"
+  ]
+}

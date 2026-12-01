@@ -1,0 +1,7 @@
+{
+  "type": "starfantasy_pigworld:drift_bottle",
+  "biomes": "starfantasy_pigworld:far_dream_ocean",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

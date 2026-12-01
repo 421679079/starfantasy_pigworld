@@ -1,0 +1,42 @@
+{
+  "parent": "starfantasy_pigworld:root",
+  "display": {
+    "icon": {
+      "item": "starfantasy_pigworld:entity_icon",
+      "nbt": "{EntityType:\"minecraft:pig\",CreamPig:1b}"
+    },
+    "title": {
+      "translate": "advancement.starfantasy_pigworld.enter_pigworld.title",
+      "with": [
+        {
+          "translate": "dimension.starfantasy_pigworld.pigworld"
+        }
+      ]
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.enter_pigworld.description",
+      "with": [
+        {
+          "translate": "dimension.starfantasy_pigworld.pigworld"
+        }
+      ]
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "entered": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "starfantasy_pigworld:pigworld"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "entered"
+    ]
+  ]
+}

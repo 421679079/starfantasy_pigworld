@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "starfantasy_pigworld:tide_brooch"
+    },
+    {
+      "item": "starfantasy_pigworld:magma_brooch"
+    }
+  ],
+  "result": {
+    "item": "starfantasy_pigworld:boundary_brooch",
+    "count": 1
+  }
+}

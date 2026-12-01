@@ -1,0 +1,28 @@
+{
+  "parent": "starfantasy_pigworld:observe_enchanting_pig",
+  "display": {
+    "icon": {
+      "item": "minecraft:enchanting_table"
+    },
+    "title": {
+      "translate": "advancement.starfantasy_pigworld.use_enchanting_pig.title"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.use_enchanting_pig.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "completed"
+    ]
+  ]
+}

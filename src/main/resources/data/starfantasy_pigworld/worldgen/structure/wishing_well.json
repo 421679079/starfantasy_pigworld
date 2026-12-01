@@ -1,0 +1,14 @@
+{
+  "type": "starfantasy_pigworld:landscape",
+  "biomes": "starfantasy_pigworld:berry_garden",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "grove": false,
+  "template": "starfantasy_pigworld:landscapes/wishing_well",
+  "ground_anchor": [
+    4,
+    4,
+    4
+  ]
+}

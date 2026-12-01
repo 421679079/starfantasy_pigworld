@@ -1,0 +1,14 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "starfantasy_pigworld:pig_village/town_centers/carrot_fountain",
+        "processors": "starfantasy_pigworld:pig_village/foundation",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

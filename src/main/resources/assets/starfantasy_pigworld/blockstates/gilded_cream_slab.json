@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "starfantasy_pigworld:block/gilded_cream_slab"
+    },
+    "type=double": {
+      "model": "starfantasy_pigworld:block/gilded_cream_bricks"
+    },
+    "type=top": {
+      "model": "starfantasy_pigworld:block/gilded_cream_slab_top"
+    }
+  }
+}

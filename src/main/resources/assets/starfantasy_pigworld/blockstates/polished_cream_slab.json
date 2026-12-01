@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "starfantasy_pigworld:block/polished_cream_slab"
+    },
+    "type=double": {
+      "model": "starfantasy_pigworld:block/cream_tiles"
+    },
+    "type=top": {
+      "model": "starfantasy_pigworld:block/polished_cream_slab_top"
+    }
+  }
+}

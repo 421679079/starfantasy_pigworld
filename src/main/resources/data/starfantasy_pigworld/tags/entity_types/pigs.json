@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:pig",
+    "starfantasy_pigworld:pig_villager",
+    "starfantasy_pigworld:qunyou_flying",
+    "starfantasy_pigworld:qunyou_copper",
+    "starfantasy_pigworld:qunyou_coal",
+    "starfantasy_pigworld:qunyou_iron",
+    "starfantasy_pigworld:qunyou_gold",
+    "starfantasy_pigworld:qunyou_diamond",
+    "starfantasy_pigworld:qunyou_lapis",
+    "starfantasy_pigworld:qunyou_redstone",
+    "starfantasy_pigworld:qunyou_netherite",
+    "starfantasy_pigworld:qunyou_rainbow",
+    "starfantasy_pigworld:qunyou_apocalyptium"
+  ]
+}

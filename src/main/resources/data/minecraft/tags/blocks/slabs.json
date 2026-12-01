@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "starfantasy_pigworld:cream_brick_slab",
+    "starfantasy_pigworld:carrot_slab",
+    "starfantasy_pigworld:leaf_slab",
+    "starfantasy_pigworld:gilded_cream_slab",
+    "starfantasy_pigworld:polished_cream_slab"
+  ]
+}

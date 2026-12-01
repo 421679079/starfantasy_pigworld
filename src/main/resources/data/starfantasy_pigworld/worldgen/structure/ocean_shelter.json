@@ -1,0 +1,14 @@
+{
+  "type": "starfantasy_pigworld:ocean_floor",
+  "biomes": "starfantasy_pigworld:far_dream_ocean",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "template": "starfantasy_pigworld:landscapes/ocean_shelter",
+  "seabed_anchor": [
+    15,
+    6,
+    13
+  ],
+  "minimum_depth": 15
+}

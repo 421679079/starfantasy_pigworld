@@ -1,0 +1,28 @@
+{
+  "parent": "starfantasy_pigworld:observe_fisherman_pig",
+  "display": {
+    "icon": {
+      "item": "minecraft:cod"
+    },
+    "title": {
+      "translate": "advancement.starfantasy_pigworld.use_fisherman_pig.title"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.use_fisherman_pig.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "completed"
+    ]
+  ]
+}

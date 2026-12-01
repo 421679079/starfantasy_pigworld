@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "starfantasy_pigworld:pig_generator",
+          "functions": [
+            {
+              "function": "minecraft:copy_name",
+              "source": "block_entity"
+            },
+            {
+              "function": "minecraft:copy_nbt",
+              "source": "block_entity",
+              "ops": [
+                { "source": "CapturedEntity", "target": "BlockEntityTag.CapturedEntity", "op": "replace" },
+                { "source": "Items", "target": "BlockEntityTag.Items", "op": "replace" },
+                { "source": "BurnTime", "target": "BlockEntityTag.BurnTime", "op": "replace" },
+                { "source": "BurnTotal", "target": "BlockEntityTag.BurnTotal", "op": "replace" },
+                { "source": "ProductionProgress", "target": "BlockEntityTag.ProductionProgress", "op": "replace" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "feature": "starfantasy_pigworld:garden_cover",
+  "placement": [
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

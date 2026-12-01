@@ -1,0 +1,49 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.starfantasy.pigworld.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "pigworld.refmap.json",
+  "mixins": [
+    "UnbreakableItemStackMixin",
+    "UnbreakableHelperMixin",
+    "UnbreakableTableMixin",
+    "UnbreakableLeveledLootMixin",
+    "UnbreakableRandomLootMixin",
+    "CropAgeAccessor",
+    "FarmingBlockMixin",
+    "FarmingGameModeMixin",
+    "FarmingUseMixin",
+    "RightClickCropHarvestMixin",
+    "FluidRepulsionFlowMixin",
+    "SmeltingBlockMixin",
+    "BallastPlayerMixin",
+    "BallastTravelMixin",
+    "LivingEntityDeathMixin",
+    "PigGrowthMixin",
+    "PigLightningMixin",
+    "PigSaddleDropMixin",
+    "PigAttributeLimitMixin",
+    "ApocalyptiumDamageMixin",
+    "VillageStructureConfigMixin",
+    "GardenSceneryStartMixin",
+    "VillageResidentConfigMixin",
+    "BigPigAppearanceMixin",
+    "StarSpringProtectionMixin",
+    "PigWorldSleepMixin",
+    "PigWorldWeatherMixin",
+    "StructureSafetyMixin",
+    "CosmosPullFlightMixin",
+    "PigGeneratorLootMixin",
+    "RandomizableContainerLootAccessor"
+  ],
+  "client": [
+    "DivingGogglesLightMixin",
+    "DivingGogglesVisionMixin",
+    "BallastCrouchMixin",
+    "AnimalLoveMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "starfantasy_pigworld:block/flowering_lily",
+        "y": 0
+      },
+      {
+        "model": "starfantasy_pigworld:block/flowering_lily",
+        "y": 90
+      },
+      {
+        "model": "starfantasy_pigworld:block/flowering_lily",
+        "y": 180
+      },
+      {
+        "model": "starfantasy_pigworld:block/flowering_lily",
+        "y": 270
+      }
+    ]
+  }
+}

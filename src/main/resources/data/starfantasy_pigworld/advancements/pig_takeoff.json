@@ -1,0 +1,23 @@
+{
+  "parent": "starfantasy_pigworld:big_pig_complete",
+  "display": {
+    "icon": {
+      "item": "minecraft:elytra"
+    },
+    "title": {
+      "translate": "advancement.starfantasy_pigworld.pig_takeoff.title"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.pig_takeoff.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

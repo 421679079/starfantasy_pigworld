@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B",
+    "B"
+  ],
+  "key": {
+    "B": {
+      "item": "starfantasy_pigworld:cream_bricks"
+    }
+  },
+  "result": {
+    "item": "starfantasy_pigworld:cream_pillar",
+    "count": 2
+  }
+}

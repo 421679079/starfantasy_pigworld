@@ -1,0 +1,24 @@
+{
+  "parent": "starfantasy_pigworld:root",
+  "display": {
+    "icon": {
+      "item": "starfantasy_pigworld:entity_icon",
+      "nbt": "{EntityType:\"minecraft:pig\",CreamPig:1b}"
+    },
+    "title": {
+      "translate": "advancement.starfantasy_pigworld.big_pig_feed.title"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.big_pig_feed.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

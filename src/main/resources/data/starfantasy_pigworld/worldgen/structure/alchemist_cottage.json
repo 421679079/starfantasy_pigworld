@@ -1,0 +1,8 @@
+{
+  "type": "starfantasy_pigworld:wilderness_cottage",
+  "biomes": "#starfantasy_pigworld:has_structure/wilderness_cottages",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "template": "starfantasy_pigworld:wilderness/alchemist_cottage"
+}

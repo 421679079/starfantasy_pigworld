@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "starfantasy_pigworld:glowing_glass",
+  "pattern": [
+    "###",
+    "#D#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:glass"
+    },
+    "D": {
+      "item": "starfantasy_pigworld:glow_kelp"
+    }
+  },
+  "result": {
+    "item": "starfantasy_pigworld:glowing_glass",
+    "count": 8
+  }
+}

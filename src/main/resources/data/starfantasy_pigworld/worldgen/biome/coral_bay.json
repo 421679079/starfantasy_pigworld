@@ -1,0 +1,35 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.8,
+  "downfall": 0.4,
+  "effects": {
+    "sky_color": 9157093,
+    "fog_color": 14015461,
+    "water_color": 5811650,
+    "water_fog_color": 4357013,
+    "grass_color": 13143198,
+    "foliage_color": 10333327
+  },
+  "spawners": {},
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [
+      "starfantasy_pigworld:calcite_rocks"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "starfantasy_pigworld:cherry_trees",
+      "starfantasy_pigworld:coral_gardens",
+      "starfantasy_pigworld:garden_cover"
+    ],
+    []
+  ]
+}

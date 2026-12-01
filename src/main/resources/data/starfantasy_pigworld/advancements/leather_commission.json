@@ -1,0 +1,28 @@
+{
+  "parent": "starfantasy_pigworld:observe_leather_pig",
+  "display": {
+    "icon": {
+      "item": "minecraft:leather"
+    },
+    "title": {
+      "translate": "advancement.starfantasy_pigworld.leather_commission.title"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.leather_commission.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "completed"
+    ]
+  ]
+}

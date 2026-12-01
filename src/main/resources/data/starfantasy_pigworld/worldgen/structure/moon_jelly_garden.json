@@ -1,0 +1,14 @@
+{
+  "type": "starfantasy_pigworld:ocean_floor",
+  "biomes": "starfantasy_pigworld:far_dream_ocean",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "template": "starfantasy_pigworld:landscapes/moon_jelly_garden",
+  "seabed_anchor": [
+    13,
+    1,
+    10
+  ],
+  "minimum_depth": 27
+}

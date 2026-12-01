@@ -1,0 +1,28 @@
+{
+  "parent": "starfantasy_pigworld:observe_strategist_pig",
+  "display": {
+    "icon": {
+      "item": "minecraft:enchanted_book"
+    },
+    "title": {
+      "translate": "advancement.starfantasy_pigworld.strategist_commission.title"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.strategist_commission.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "completed"
+    ]
+  ]
+}

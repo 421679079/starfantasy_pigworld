@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "starfantasy_pigworld:block/cream_pillar"
+    },
+    "axis=x": {
+      "model": "starfantasy_pigworld:block/cream_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "starfantasy_pigworld:block/cream_pillar",
+      "x": 90
+    }
+  }
+}

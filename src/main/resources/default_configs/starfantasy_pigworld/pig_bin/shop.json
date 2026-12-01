@@ -1,0 +1,315 @@
+{
+  "tabs": {
+    "seeds": {
+      "name": {"translate": "shop.starfantasy_pigworld.tab.seeds"},
+      "entries": [
+        {
+          "item": "minecraft:wheat_seeds",
+          "price": 36,
+          "unit_count": 6
+        },
+        {
+          "item": "minecraft:beetroot_seeds",
+          "price": 36,
+          "unit_count": 6
+        },
+        {
+          "item": "minecraft:sugar_cane",
+          "price": 60,
+          "unit_count": 3
+        },
+        {
+          "item": "minecraft:nether_wart",
+          "price": 600,
+          "unit_count": 3
+        },
+        {
+          "item": "minecraft:carrot",
+          "price": 20
+        },
+        {
+          "item": "minecraft:potato",
+          "price": 20
+        },
+        {
+          "item": "minecraft:pumpkin_seeds",
+          "price": 100
+        },
+        {
+          "item": "minecraft:melon_seeds",
+          "price": 100
+        },
+        {
+          "item": "minecraft:oak_sapling",
+          "price": 100
+        },
+        {
+          "item": "minecraft:spruce_sapling",
+          "price": 100
+        },
+        {
+          "item": "minecraft:birch_sapling",
+          "price": 100
+        },
+        {
+          "item": "minecraft:acacia_sapling",
+          "price": 100
+        },
+        {
+          "item": "minecraft:jungle_sapling",
+          "price": 200
+        },
+        {
+          "item": "minecraft:dark_oak_sapling",
+          "price": 200
+        },
+        {
+          "item": "minecraft:mangrove_propagule",
+          "price": 200
+        },
+        {
+          "item": "minecraft:cherry_sapling",
+          "price": 300
+        }
+      ]
+    },
+    "materials": {
+      "name": {"translate": "shop.starfantasy_pigworld.tab.materials"},
+      "entries": [
+        {
+          "item": "minecraft:bone",
+          "price": 20
+        },
+        {
+          "item": "minecraft:string",
+          "price": 20
+        },
+        {
+          "item": "minecraft:leather",
+          "price": 30
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "price": 40
+        },
+        {
+          "item": "minecraft:slime_ball",
+          "price": 80
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "price": 400
+        },
+        {
+          "item": "minecraft:blaze_rod",
+          "price": 500
+        },
+        {
+          "item": "minecraft:phantom_membrane",
+          "price": 300
+        },
+        {
+          "item": "minecraft:ghast_tear",
+          "price": 700
+        }
+      ]
+    },
+    "tools": {
+      "name": {"translate": "shop.starfantasy_pigworld.tab.tools"},
+      "entries": [
+        {
+          "item": "minecraft:iron_hoe",
+          "price": 100
+        },
+        {
+          "item": "minecraft:iron_shovel",
+          "price": 120
+        },
+        {
+          "item": "minecraft:iron_axe",
+          "price": 150
+        },
+        {
+          "item": "minecraft:iron_pickaxe",
+          "price": 200
+        },
+        {
+          "item": "minecraft:bucket",
+          "price": 200
+        },
+        {
+          "item": "minecraft:name_tag",
+          "price": 5000
+        },
+        {
+          "item": "minecraft:lantern",
+          "price": 100
+        },
+        {
+          "item": "minecraft:torch",
+          "price": 160,
+          "unit_count": 16
+        }
+      ]
+    },
+    "animals": {
+      "name": {"translate": "shop.starfantasy_pigworld.tab.animals"},
+      "entries": [
+        {
+          "show_name": {"translate": "entity.minecraft.pig"},
+          "item": "starfantasy_pigworld:animal_contract",
+          "price": 1200,
+          "nbt": {
+            "EntityId": "minecraft:pig"
+          }
+        },
+        {
+          "show_name": {"translate": "entity.minecraft.chicken"},
+          "item": "starfantasy_pigworld:animal_contract",
+          "price": 1600,
+          "nbt": {
+            "EntityId": "minecraft:chicken"
+          }
+        },
+        {
+          "show_name": {"translate": "entity.minecraft.cow"},
+          "item": "starfantasy_pigworld:animal_contract",
+          "price": 2000,
+          "nbt": {
+            "EntityId": "minecraft:cow"
+          }
+        },
+        {
+          "show_name": {"translate": "entity.minecraft.sheep"},
+          "item": "starfantasy_pigworld:animal_contract",
+          "price": 2000,
+          "nbt": {
+            "EntityId": "minecraft:sheep"
+          }
+        }
+      ]
+    },
+    "enchanted_books": {
+      "name": {"translate": "shop.starfantasy_pigworld.tab.enchanted_books"},
+      "entries": [
+        {
+          "item": "minecraft:enchanted_book",
+          "show_name": {"translate": "enchantment.minecraft.sharpness", "extra": [" ", {"translate": "enchantment.level.4"}]},
+          "price": 1600,
+          "nbt": {
+            "StoredEnchantments": [
+              {
+                "id": "minecraft:sharpness",
+                "lvl": 4
+              }
+            ]
+          }
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "show_name": {"translate": "enchantment.minecraft.power", "extra": [" ", {"translate": "enchantment.level.4"}]},
+          "price": 1600,
+          "nbt": {
+            "StoredEnchantments": [
+              {
+                "id": "minecraft:power",
+                "lvl": 4
+              }
+            ]
+          }
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "show_name": {"translate": "enchantment.minecraft.efficiency", "extra": [" ", {"translate": "enchantment.level.4"}]},
+          "price": 1600,
+          "nbt": {
+            "StoredEnchantments": [
+              {
+                "id": "minecraft:efficiency",
+                "lvl": 4
+              }
+            ]
+          }
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "show_name": {"translate": "enchantment.minecraft.protection", "extra": [" ", {"translate": "enchantment.level.4"}]},
+          "price": 2400,
+          "nbt": {
+            "StoredEnchantments": [
+              {
+                "id": "minecraft:protection",
+                "lvl": 4
+              }
+            ]
+          }
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "show_name": {"translate": "enchantment.minecraft.unbreaking", "extra": [" ", {"translate": "enchantment.level.3"}]},
+          "price": 2000,
+          "nbt": {
+            "StoredEnchantments": [
+              {
+                "id": "minecraft:unbreaking",
+                "lvl": 3
+              }
+            ]
+          }
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "show_name": {"translate": "enchantment.minecraft.fortune", "extra": [" ", {"translate": "enchantment.level.3"}]},
+          "price": 3600,
+          "nbt": {
+            "StoredEnchantments": [
+              {
+                "id": "minecraft:fortune",
+                "lvl": 3
+              }
+            ]
+          }
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "show_name": {"translate": "enchantment.minecraft.looting", "extra": [" ", {"translate": "enchantment.level.3"}]},
+          "price": 3600,
+          "nbt": {
+            "StoredEnchantments": [
+              {
+                "id": "minecraft:looting",
+                "lvl": 3
+              }
+            ]
+          }
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "show_name": {"translate": "enchantment.minecraft.mending"},
+          "price": 8000,
+          "nbt": {
+            "StoredEnchantments": [
+              {
+                "id": "minecraft:mending",
+                "lvl": 1
+              }
+            ]
+          }
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "show_name": {"translate": "enchantment.starfantasy_pigworld.unbreakable"},
+          "price": 50000,
+          "nbt": {
+            "StoredEnchantments": [
+              {
+                "id": "starfantasy_pigworld:unbreakable",
+                "lvl": 1
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "parent": "starfantasy_pigworld:enter_pigworld",
+  "display": {
+    "icon": {
+      "item": "minecraft:carrot"
+    },
+    "title": {
+      "translate": "structure.starfantasy_pigworld.cloud_vine_carrot_house"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.discover_structure",
+      "with": [
+        {
+          "translate": "structure.starfantasy_pigworld.cloud_vine_carrot_house"
+        }
+      ]
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "found": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "starfantasy_pigworld:cloud_vine_carrot_house"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "found"
+    ]
+  ]
+}

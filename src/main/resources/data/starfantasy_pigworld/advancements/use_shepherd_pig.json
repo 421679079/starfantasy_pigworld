@@ -1,0 +1,28 @@
+{
+  "parent": "starfantasy_pigworld:observe_shepherd_pig",
+  "display": {
+    "icon": {
+      "item": "minecraft:white_wool"
+    },
+    "title": {
+      "translate": "advancement.starfantasy_pigworld.use_shepherd_pig.title"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.use_shepherd_pig.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "completed"
+    ]
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_tide_brooch": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "starfantasy_pigworld:tide_brooch"
+            ]
+          }
+        ]
+      }
+    },
+    "has_magma_brooch": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "starfantasy_pigworld:magma_brooch"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "starfantasy_pigworld:accessories/boundary_brooch"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_tide_brooch",
+      "has_magma_brooch",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "starfantasy_pigworld:accessories/boundary_brooch"
+    ]
+  }
+}

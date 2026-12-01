@@ -1,0 +1,82 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "starfantasy_pigworld:money"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.5
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "starfantasy_pigworld:chests/great_pig_ship/supplies/rigging_cherry_planks"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "starfantasy_pigworld:chests/great_pig_ship/supplies/rigging_dark_oak_log"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "starfantasy_pigworld:chests/great_pig_ship/supplies/rigging_string"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "starfantasy_pigworld:chests/great_pig_ship/supplies/rigging_white_wool"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "starfantasy_pigworld:chests/great_pig_ship/supplies/rigging_chain"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "starfantasy_pigworld:chests/great_pig_ship/supplies/rigging_coal"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "starfantasy_pigworld:chests/great_pig_ship/supplies/rigging_copper_ingot"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "starfantasy_pigworld:chests/great_pig_ship/supplies/rigging_iron_ingot"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:lead",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.15
+        }
+      ]
+    }
+  ]
+}

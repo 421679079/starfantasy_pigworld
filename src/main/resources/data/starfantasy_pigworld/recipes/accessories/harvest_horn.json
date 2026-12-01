@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "starfantasy_pigworld:harvest_gloves" },
+    { "item": "starfantasy_pigworld:tilling_ring" },
+    { "item": "starfantasy_pigworld:sprouting_straw_hat" },
+    { "item": "starfantasy_pigworld:furnace_mantle" }
+  ],
+  "result": {
+    "item": "starfantasy_pigworld:harvest_horn",
+    "count": 1
+  }
+}

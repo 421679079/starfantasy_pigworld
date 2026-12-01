@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ingredient": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "starfantasy_pigworld:harvest_gloves",
+              "starfantasy_pigworld:tilling_ring",
+              "starfantasy_pigworld:sprouting_straw_hat",
+              "starfantasy_pigworld:furnace_mantle"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": { "recipe": "starfantasy_pigworld:accessories/harvest_horn" }
+    }
+  },
+  "requirements": [["has_ingredient", "has_the_recipe"]],
+  "rewards": {
+    "recipes": ["starfantasy_pigworld:accessories/harvest_horn"]
+  }
+}

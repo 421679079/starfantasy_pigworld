@@ -1,0 +1,23 @@
+{
+  "parent": "starfantasy_pigworld:big_pig_feed",
+  "display": {
+    "icon": {
+      "item": "minecraft:carrot"
+    },
+    "title": {
+      "translate": "advancement.starfantasy_pigworld.big_pig_complete.title"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.big_pig_complete.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

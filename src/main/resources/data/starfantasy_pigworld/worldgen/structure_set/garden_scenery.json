@@ -1,0 +1,11 @@
+{
+  "structures": [
+    { "structure": "starfantasy_pigworld:garden_scenery", "weight": 1 }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 6,
+    "separation": 4,
+    "salt": 61892017
+  }
+}

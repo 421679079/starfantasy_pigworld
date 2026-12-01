@@ -1,0 +1,50 @@
+{
+  "structures": [
+    {
+      "structure": "starfantasy_pigworld:pig_village",
+      "weight": 16
+    },
+    {
+      "structure": "starfantasy_pigworld:fisherman_cottage",
+      "weight": 8
+    },
+    {
+      "structure": "starfantasy_pigworld:farmer_cottage",
+      "weight": 8
+    },
+    {
+      "structure": "starfantasy_pigworld:cloud_vine_carrot_house",
+      "weight": 2
+    },
+    {
+      "structure": "starfantasy_pigworld:strategist_cottage",
+      "weight": 6
+    },
+    {
+      "structure": "starfantasy_pigworld:alchemist_cottage",
+      "weight": 6
+    },
+    {
+      "structure": "starfantasy_pigworld:heart_pond",
+      "weight": 3
+    },
+    {
+      "structure": "starfantasy_pigworld:giant_cherry",
+      "weight": 2
+    },
+    {
+      "structure": "starfantasy_pigworld:wishing_well",
+      "weight": 3
+    },
+    {
+      "structure": "starfantasy_pigworld:giant_pig_statue",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 24,
+    "separation": 16,
+    "salt": 10387312
+  }
+}

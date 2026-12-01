@@ -1,0 +1,8 @@
+{
+  "type": "starfantasy_pigworld:wilderness_cottage",
+  "biomes": "starfantasy_pigworld:berry_garden",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "template": "starfantasy_pigworld:wilderness/cloud_vine_carrot_house"
+}

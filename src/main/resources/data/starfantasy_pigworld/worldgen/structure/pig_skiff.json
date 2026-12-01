@@ -1,0 +1,13 @@
+{
+  "type": "starfantasy_pigworld:surface_boat",
+  "biomes": "starfantasy_pigworld:far_dream_ocean",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "template": "starfantasy_pigworld:surface_ships/pig_skiff",
+  "waterline_anchor": [
+    2,
+    2,
+    4
+  ]
+}

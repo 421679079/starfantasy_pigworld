@@ -1,0 +1,7 @@
+{
+  "processors": [
+    {
+      "processor_type": "starfantasy_pigworld:village_foundation"
+    }
+  ]
+}

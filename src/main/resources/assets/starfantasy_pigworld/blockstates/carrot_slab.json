@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "starfantasy_pigworld:block/carrot_slab"
+    },
+    "type=top": {
+      "model": "starfantasy_pigworld:block/carrot_slab_top"
+    },
+    "type=double": {
+      "model": "starfantasy_pigworld:block/carrot_bricks"
+    }
+  }
+}

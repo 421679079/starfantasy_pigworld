@@ -1,0 +1,51 @@
+{
+  "parent": "starfantasy_pigworld:find_pig_village",
+  "display": {
+    "icon": {
+      "item": "starfantasy_pigworld:entity_icon",
+      "nbt": "{EntityType:\"starfantasy_pigworld:pig_villager\",EntityData:{CitizenProfession:\"LEATHERWORKER\"}}"
+    },
+    "title": {
+      "translate": "profession.starfantasy_pigworld.leatherworker"
+    },
+    "description": {
+      "translate": "advancement.starfantasy_pigworld.observe_leather_pig.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "observed": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "player",
+                "looking_at": {
+                  "type": "starfantasy_pigworld:pig_villager",
+                  "nbt": "{CitizenProfession:\"LEATHERWORKER\"}",
+                  "distance": {
+                    "absolute": {
+                      "max": 30
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "observed"
+    ]
+  ]
+}

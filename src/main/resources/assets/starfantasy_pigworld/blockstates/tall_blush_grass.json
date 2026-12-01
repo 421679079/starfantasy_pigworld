@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "starfantasy_pigworld:block/tall_blush_grass_lower"
+    },
+    "half=upper": {
+      "model": "starfantasy_pigworld:block/tall_blush_grass_upper"
+    }
+  }
+}
