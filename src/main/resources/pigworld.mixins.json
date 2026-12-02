@@ -23,7 +23,6 @@
     "PigGrowthMixin",
     "PigLightningMixin",
     "PigSaddleDropMixin",
-    "PigAttributeLimitMixin",
     "ApocalyptiumDamageMixin",
     "VillageStructureConfigMixin",
     "GardenSceneryStartMixin",

@@ -17,7 +17,6 @@ public final class RarePig extends Pig {
     public boolean apocalyptium(){return getType()==PigWorldEntities.APOCALYPTIUM.get();}
     public RarePig(EntityType<? extends Pig> type,Level level){
         super(type,level);
-        if(type==PigWorldEntities.APOCALYPTIUM.get())((PigAttributeLimits)getAttribute(Attributes.ARMOR)).pigworld$minimumMaximum(32);
     }
     private static ArmorMaterials material(EntityType<?> type){
         if(type==PigWorldEntities.RAINBOW.get())return ArmorMaterials.NETHERITE;
